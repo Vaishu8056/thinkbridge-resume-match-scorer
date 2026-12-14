@@ -1,0 +1,17 @@
+B.Tech in Information Technology (2026) | CGPA: 8.4/10
+Location: Chennai, Tamil Nadu
+
+Technical Skills:
+Languages: Java, JavaScript (ES6+), Python, SQL
+Frontend: React.js, HTML5, CSS3, Responsive UI Design
+Backend & DB: Node.js, Express.js, RESTful APIs, MongoDB, MySQL
+AI & Tools: LLM API Integration (OpenAI / Groq JSON mode), Prompt Engineering, Git, GitHub, Postman
+
+Projects:
+1. AI Hiring & Resume Match Evaluator (Node.js, Express, React, LLM APIs)
+- Built an end-to-end web application that extracts text from PDF resumes, redacts PII, and scores candidates against job descriptions using a 100-point weighted rubric.
+- Enforced strict JSON schema validation and built a multi-provider fallback adapter to handle API authentication failures gracefully.
+
+2. Course Recommendation & Inventory Engine (React.js, Node.js, Express.js, MongoDB)
+- Designed and deployed a full-stack data-driven recommendation engine serving personalized course matches via REST APIs.
+- Optimized backend lookup queries, reducing average API response time by 35%.

@@ -1,0 +1,16 @@
+Role: AI Native Product Engineer (Full-Stack)
+Seniority: Junior to Mid-Level (0–3 years)
+Location: Chennai (Onsite / Hybrid)
+
+Must-Have Requirements:
+- Strong proficiency in JavaScript/TypeScript, React.js, and Node.js / Express.js.
+- Hands-on experience integrating LLM APIs with structured JSON outputs.
+- Experience building full-stack projects with relational or NoSQL databases (MySQL, PostgreSQL, or MongoDB).
+- Ability to handle edge cases, API errors, and input validation cleanly.
+
+Nice-to-Have:
+- Experience parsing documents (PDF/DOCX) or building RAG/agentic pipelines.
+- Familiarity with prompt guardrails, PII redaction, or evaluation rubrics.
+
+Hard Constraints:
+- Must be able to work from Chennai office or relocate immediately.
